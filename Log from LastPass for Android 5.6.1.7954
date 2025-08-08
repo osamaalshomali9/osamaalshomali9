@@ -1,0 +1,261 @@
+٠٣-٠٧ ٠٩:١٦:٤٠.٤٣٨ I/LastPass Developer settings enabled: false
+٠٣-٠٧ ٠٩:١٦:٤٢.٠٩٥ I/LastPass - TagCryptogra Created key pair for test_key_alias
+٠٣-٠٧ ٠٩:١٦:٤٢.٠٩٦ D/LastPass - TagCryptogra Validating keystore with test_key_alias
+٠٣-٠٧ ٠٩:١٦:٤٢.١٠٩ D/LastPass - TagCryptogra Encrypted data of test_key_alias
+٠٣-٠٧ ٠٩:١٦:٤٢.٢٦٣ D/LastPass - TagCryptogra Decrypted data of test_key_alias
+٠٣-٠٧ ٠٩:١٦:٤٢.٢٦٣ I/LastPass - TagCryptogra Key store valid
+٠٣-٠٧ ٠٩:١٦:٤٢.٣١٩ I/LastPass - TagAutofill Upgrade state ٠
+٠٣-٠٧ ٠٩:١٦:٤٢.٣٢٢ D/LastPass accessibilityEnabled = 0
+٠٣-٠٧ ٠٩:١٦:٤٢.٣٢٢ D/LastPass Accessibility is disabled.
+٠٣-٠٧ ٠٩:١٦:٤٢.٣٢٩ D/LastPass - TagLanguage Unsupported device language ar_AE falling back to en_US
+03-07 09:16:42.413 I/LastPass Main activity create start
+03-07 09:16:43.638 I/LastPass - TagCryptogra Created key pair for LastPass
+03-07 09:16:43.652 I/LastPass - TagCryptogra Key alias already exists LastPass
+03-07 09:16:43.658 I/LastPass - TagCryptogra Key alias already exists LastPass
+03-07 09:16:43.659 D/LastPass - TagLifecycle Network: true
+03-07 09:16:43.660 I/LastPass - TagCryptogra Key alias already exists LastPass
+03-07 09:16:44.605 D/LastPass handle intent action=android.intent.action.MAIN; url=null
+03-07 09:16:44.606 D/LastPass refresh view model
+03-07 09:16:44.662 D/LastPass - TagLifecycle main activity create finished
+03-07 09:16:45.023 D/LastPass - TagNetwork Sending segment event Application Installed
+03-07 09:16:45.029 D/LastPass accessibilityEnabled = 0
+03-07 09:16:45.030 D/LastPass Accessibility is disabled.
+03-07 09:16:45.032 D/LastPass update login state: not logged in
+03-07 09:16:45.058 D/LastPass - TagBilling found stored order confirmation request
+03-07 09:16:45.060 D/LastPass - TagNetwork Sending segment event Application Started
+03-07 09:16:45.071 D/LastPass resume tabs
+03-07 09:16:46.132 D/LastPass pause tabs
+03-07 09:16:46.157 D/LastPass save browser state (0 tabs, active=lp)
+03-07 09:16:46.216 D/LastPass open vault
+03-07 09:16:46.217 D/LastPass update login state: not logged in
+03-07 09:16:46.419 D/LastPass got event prepare_options_menu
+03-07 09:16:46.565 D/LastPass - TagNetwork Sending segment event Onboarding Reminder Set
+03-07 09:16:46.565 D/LastPass - TagNetwork State -> On
+03-07 09:16:46.614 D/LastPass - TagNetwork Sending segment event Onboarding Intro
+03-07 09:16:47.617 D/LastPass Getting masked IP
+03-07 09:16:47.639 D/LastPass - TagNetwork --------------------------- REQUEST ----- ID: 5146429
+GET https://lastpass.com/lmiapi/clients/info http/1.1
+-----------------------------------------
+
+03-07 09:16:48.141 D/LastPass - TagNetwork --------------------------- RESPONSE (time: 503 ms) ----- ID: 5146429
+Status code: 200
+
+03-07 09:16:51.023 D/LastPass - TagNetwork Sending segment event Onboarding Email
+03-07 09:16:51.137 D/LastPass - TagNetwork --------------------------- REQUEST ----- ID: 2784293
+GET https://lastpass.com/lmiapi/create-account/details http/1.1
+-----------------------------------------
+
+03-07 09:16:51.359 D/LastPass - TagNetwork --------------------------- RESPONSE (time: 222 ms) ----- ID: 2784293
+Status code: 200
+
+03-07 09:16:57.893 D/LastPass - TagNetwork Sending segment event Onboarding Intro
+03-07 09:17:00.642 D/LastPass - TagNetwork Sending segment event Onboarding Skip To Login
+03-07 09:17:00.705 D/LastPass accessibilityEnabled = 0
+03-07 09:17:00.706 D/LastPass Accessibility is disabled.
+03-07 09:17:00.839 D/LastPass accessibilityEnabled = 0
+03-07 09:17:00.839 D/LastPass Accessibility is disabled.
+03-07 09:17:00.841 D/LastPass update login state: not logged in
+03-07 09:17:00.854 D/LastPass - TagBilling found stored order confirmation request
+03-07 09:17:00.859 D/LastPass resume tabs
+03-07 09:17:07.518 D/LastPass - TagNetwork --------------------------- REQUEST ----- ID: 3721338
+GET https://lastpass.com/lmiapi/login/type?username=**** http/1.1
+-----------------------------------------
+
+03-07 09:17:07.738 D/LastPass - TagNetwork --------------------------- RESPONSE (time: 221 ms) ----- ID: 3721338
+Status code: 200
+
+03-07 09:17:07.743 D/LastPass - TagLogin Federated state com.lastpass.lpandroid.domain.account.adfs.FederatedLoginFlow$FlowState$Undefined@b30c276 completed
+03-07 09:17:07.744 D/LastPass - TagLogin Enter Federated state: com.lastpass.lpandroid.domain.account.adfs.FederatedLoginFlow$FlowState$NotFederatedUser@a82d4e4
+03-07 09:17:38.820 D/LastPass - TagCryptogra Using JNI PBKDF2
+03-07 09:17:39.027 D/LastPass - TagCryptogra Generating key hash with iterations > 1
+03-07 09:17:39.027 D/LastPass - TagCryptogra Using JNI PBKDF2
+03-07 09:17:39.028 D/LastPass - TagLogin start login 
+03-07 09:17:39.029 W/LastPass - TagCryptogra Error reading key file contents
+03-07 09:17:39.032 D/LastPass - TagCryptogra No need to force Java PBKDF2
+03-07 09:17:39.034 D/LastPass - TagCryptogra Creating new key for LastPass
+03-07 09:17:39.041 I/LastPass - TagCryptogra Key alias already exists LastPass
+03-07 09:17:39.088 D/LastPass - TagCryptogra Encrypted data of LastPass
+03-07 09:17:39.247 D/LastPass - TagCryptogra Decrypted data of LastPass
+03-07 09:17:39.397 D/LastPass - TagCryptogra Decrypted data of LastPass
+03-07 09:17:39.400 I/LastPass - TagCryptogra Key alias already exists LastPass
+03-07 09:17:39.405 D/LastPass - TagNetwork --------------------------- REQUEST ----- ID: 9648890
+POST https://lastpass.com/login.php http/1.1
+-----------------------------------------
+
+03-07 09:17:40.597 D/LastPass - TagNetwork --------------------------- RESPONSE (time: 1192 ms) ----- ID: 9648890
+Status code: 200
+
+03-07 09:17:40.615 D/LastPass - TagLogin login failed: unifiedloginresult
+03-07 09:17:40.616 D/LastPass - TagCryptogra Force java implementation: false
+03-07 09:17:40.619 W/LastPass - TagCryptogra Couldn't delete key file
+03-07 09:17:40.620 D/LastPass - TagLogin logged out
+03-07 09:17:40.626 D/LastPass update vault data
+03-07 09:17:40.628 D/LastPass - TagNetwork --------------------------- REQUEST ----- ID: 5236013
+POST https://lastpass.com/logout.php?noredirect=1 http/1.1
+-----------------------------------------
+
+03-07 09:17:40.628 D/LastPass open vault
+03-07 09:17:40.629 D/LastPass update login state: not logged in
+03-07 09:17:40.632 D/LastPass - TagCryptogra Force java implementation: false
+03-07 09:17:40.633 D/LastPass - TagReprompt Set reprompt forced = false
+03-07 09:17:40.642 W/LastPass - TagLogin Login failure with message Try again OR look for an email from LastPass to verify it's you., is it a login check? false
+03-07 09:17:40.643 I/LastPass - TagLogin Rolling back flow with result LoginResult(username=, offline=false, errorCode=-1, exception=java.lang.Exception: Try again OR look for an email from LastPass to verify it's you., cause=unifiedloginresult, message=Try again OR look for an email from LastPass to verify it's you.)
+03-07 09:17:40.950 D/LastPass update login state: not logged in
+03-07 09:17:40.962 D/LastPass got event prepare_options_menu
+03-07 09:17:40.986 D/LastPass - TagLogin Login error: LoginResult(username=, offline=false, errorCode=-1, exception=java.lang.Exception: Try again OR look for an email from LastPass to verify it's you., cause=unifiedloginresult, message=Try again OR look for an email from LastPass to verify it's you.)
+03-07 09:17:41.124 D/LastPass - TagNetwork --------------------------- RESPONSE (time: 497 ms) ----- ID: 5236013
+Status code: 200
+
+03-07 09:17:52.405 D/LastPass - TagCryptogra Using JNI PBKDF2
+03-07 09:17:52.592 D/LastPass - TagCryptogra Generating key hash with iterations > 1
+03-07 09:17:52.593 D/LastPass - TagCryptogra Using JNI PBKDF2
+03-07 09:17:52.593 D/LastPass - TagLogin start login 
+03-07 09:17:52.595 W/LastPass - TagCryptogra Error reading key file contents
+03-07 09:17:52.597 D/LastPass - TagCryptogra No need to force Java PBKDF2
+03-07 09:17:52.756 D/LastPass - TagCryptogra Decrypted data of LastPass
+03-07 09:17:52.905 D/LastPass - TagCryptogra Decrypted data of LastPass
+03-07 09:17:53.055 D/LastPass - TagCryptogra Decrypted data of LastPass
+03-07 09:17:53.056 I/LastPass - TagCryptogra Key alias already exists LastPass
+03-07 09:17:53.060 D/LastPass - TagNetwork --------------------------- REQUEST ----- ID: 1783708
+POST https://lastpass.com/login.php http/1.1
+-----------------------------------------
+
+03-07 09:17:53.904 D/LastPass - TagNetwork --------------------------- RESPONSE (time: 843 ms) ----- ID: 1783708
+Status code: 200
+
+03-07 09:17:53.914 D/LastPass - TagLogin login failed: unifiedloginresult
+03-07 09:17:53.915 D/LastPass - TagCryptogra Force java implementation: false
+03-07 09:17:53.917 W/LastPass - TagCryptogra Couldn't delete key file
+03-07 09:17:53.918 D/LastPass - TagLogin logged out
+03-07 09:17:53.921 D/LastPass update vault data
+03-07 09:17:53.925 D/LastPass open vault
+03-07 09:17:53.926 D/LastPass update login state: not logged in
+03-07 09:17:53.925 D/LastPass - TagNetwork --------------------------- REQUEST ----- ID: 9209237
+POST https://lastpass.com/logout.php?noredirect=1 http/1.1
+-----------------------------------------
+
+03-07 09:17:53.924 D/LastPass - TagCryptogra Force java implementation: false
+03-07 09:17:53.933 D/LastPass - TagReprompt Set reprompt forced = false
+03-07 09:17:53.937 W/LastPass - TagLogin Login failure with message Try again OR look for an email from LastPass to verify it's you., is it a login check? false
+03-07 09:17:53.938 I/LastPass - TagLogin Rolling back flow with result LoginResult(username=, offline=false, errorCode=-1, exception=java.lang.Exception: Try again OR look for an email from LastPass to verify it's you., cause=unifiedloginresult, message=Try again OR look for an email from LastPass to verify it's you.)
+03-07 09:17:53.946 D/LastPass update login state: not logged in
+03-07 09:17:53.955 D/LastPass got event prepare_options_menu
+03-07 09:17:53.967 D/LastPass - TagLogin Login error: LoginResult(username=, offline=false, errorCode=-1, exception=java.lang.Exception: Try again OR look for an email from LastPass to verify it's you., cause=unifiedloginresult, message=Try again OR look for an email from LastPass to verify it's you.)
+03-07 09:17:54.431 D/LastPass - TagNetwork --------------------------- RESPONSE (time: 506 ms) ----- ID: 9209237
+Status code: 200
+
+03-07 09:17:56.205 D/LastPass pause tabs
+03-07 09:17:56.212 D/LastPass save browser state (0 tabs, active=lp)
+03-07 09:17:56.298 D/LastPass - TagNetwork Sending segment event Onboarding Email
+03-07 09:17:56.418 D/LastPass - TagNetwork --------------------------- REQUEST ----- ID: 6439736
+GET https://lastpass.com/lmiapi/create-account/details http/1.1
+-----------------------------------------
+
+03-07 09:17:56.624 D/LastPass - TagNetwork --------------------------- RESPONSE (time: 206 ms) ----- ID: 6439736
+Status code: 200
+
+03-07 09:18:00.501 D/LastPass - TagNetwork --------------------------- REQUEST ----- ID: 7034459
+POST https://lastpass.com/create_account.php?check=avail&username=****&lang=en_US&mistype=1 http/1.1
+-----------------------------------------
+
+03-07 09:18:01.183 D/LastPass - TagNetwork --------------------------- RESPONSE (time: 682 ms) ----- ID: 7034459
+Status code: 200
+
+03-07 09:18:01.329 D/LastPass - TagMAR Device prerequsities: AccountRecoveryFingerprintEnabledReq
+03-07 09:18:01.367 D/LastPass - TagNetwork Sending segment event Onboarding Password
+03-07 09:19:52.862 D/LastPass - TagNetwork Sending segment event Onboarding Skip To Login
+03-07 09:19:52.900 D/LastPass accessibilityEnabled = 0
+03-07 09:19:52.901 D/LastPass Accessibility is disabled.
+03-07 09:19:52.935 D/LastPass - TagNetwork --------------------------- REQUEST ----- ID: 8516169
+GET https://lastpass.com/lmiapi/login/type?username=**** http/1.1
+-----------------------------------------
+
+03-07 09:19:53.136 D/LastPass - TagCryptogra Decrypted data of LastPass
+03-07 09:19:53.143 D/LastPass accessibilityEnabled = 0
+03-07 09:19:53.144 D/LastPass Accessibility is disabled.
+03-07 09:19:53.145 D/LastPass update login state: not logged in
+03-07 09:19:53.155 D/LastPass - TagBilling found stored order confirmation request
+03-07 09:19:53.159 D/LastPass resume tabs
+03-07 09:19:53.482 D/LastPass - TagNetwork --------------------------- RESPONSE (time: 549 ms) ----- ID: 8516169
+Status code: 200
+
+03-07 09:19:53.492 D/LastPass - TagLogin Federated state com.lastpass.lpandroid.domain.account.adfs.FederatedLoginFlow$FlowState$Undefined@1d83e25 completed
+03-07 09:19:53.494 D/LastPass - TagLogin Enter Federated state: com.lastpass.lpandroid.domain.account.adfs.FederatedLoginFlow$FlowState$NotFederatedUser@859d5ab
+03-07 09:20:00.270 D/LastPass - TagCryptogra Using JNI PBKDF2
+03-07 09:20:00.462 D/LastPass - TagCryptogra Generating key hash with iterations > 1
+03-07 09:20:00.462 D/LastPass - TagCryptogra Using JNI PBKDF2
+03-07 09:20:00.463 D/LastPass - TagLogin start login 
+03-07 09:20:00.464 W/LastPass - TagCryptogra Error reading key file contents
+03-07 09:20:00.467 D/LastPass - TagCryptogra No need to force Java PBKDF2
+03-07 09:20:00.627 D/LastPass - TagCryptogra Decrypted data of LastPass
+03-07 09:20:00.776 D/LastPass - TagCryptogra Decrypted data of LastPass
+03-07 09:20:00.926 D/LastPass - TagCryptogra Decrypted data of LastPass
+03-07 09:20:00.927 I/LastPass - TagCryptogra Key alias already exists LastPass
+03-07 09:20:00.937 D/LastPass - TagNetwork --------------------------- REQUEST ----- ID: 5010425
+POST https://lastpass.com/login.php http/1.1
+-----------------------------------------
+
+03-07 09:20:01.736 D/LastPass - TagNetwork --------------------------- RESPONSE (time: 798 ms) ----- ID: 5010425
+Status code: 200
+
+03-07 09:20:01.741 D/LastPass - TagLogin login failed: unifiedloginresult
+03-07 09:20:01.742 D/LastPass - TagCryptogra Force java implementation: false
+03-07 09:20:01.745 W/LastPass - TagCryptogra Couldn't delete key file
+03-07 09:20:01.746 D/LastPass - TagLogin logged out
+03-07 09:20:01.755 D/LastPass - TagCryptogra Force java implementation: false
+03-07 09:20:01.755 D/LastPass - TagNetwork --------------------------- REQUEST ----- ID: 4240837
+POST https://lastpass.com/logout.php?noredirect=1 http/1.1
+-----------------------------------------
+
+03-07 09:20:01.756 D/LastPass - TagReprompt Set reprompt forced = false
+03-07 09:20:01.761 W/LastPass - TagLogin Login failure with message Try again OR look for an email from LastPass to verify it's you., is it a login check? false
+03-07 09:20:01.762 I/LastPass - TagLogin Rolling back flow with result LoginResult(username=, offline=false, errorCode=-1, exception=java.lang.Exception: Try again OR look for an email from LastPass to verify it's you., cause=unifiedloginresult, message=Try again OR look for an email from LastPass to verify it's you.)
+03-07 09:20:01.764 D/LastPass update vault data
+03-07 09:20:01.766 D/LastPass open vault
+03-07 09:20:01.767 D/LastPass update login state: not logged in
+03-07 09:20:01.786 D/LastPass update login state: not logged in
+03-07 09:20:01.798 D/LastPass - TagLogin Login error: LoginResult(username=, offline=false, errorCode=-1, exception=java.lang.Exception: Try again OR look for an email from LastPass to verify it's you., cause=unifiedloginresult, message=Try again OR look for an email from LastPass to verify it's you.)
+03-07 09:20:01.801 D/LastPass got event prepare_options_menu
+03-07 09:20:02.249 D/LastPass - TagNetwork --------------------------- RESPONSE (time: 494 ms) ----- ID: 4240837
+Status code: 200
+
+03-07 09:20:07.601 D/LastPass - TagNetwork Sending segment event Forgot Password Clicked
+03-07 09:20:07.641 D/LastPass pause tabs
+03-07 09:20:07.645 D/LastPass save browser state (0 tabs, active=lp)
+03-07 09:20:07.960 D/LastPass - TagCryptogra Decrypted data of LastPass
+03-07 09:20:11.063 D/LastPass - TagMAR remoteConfig: true
+03-07 09:20:11.072 I/LastPass - TagCryptogra Key alias already exists LastPass
+03-07 09:20:11.079 D/LastPass - TagLogin Showing screen 0
+03-07 09:20:11.281 D/LastPass - TagCryptogra Decrypted data of LastPass
+03-07 09:20:11.284 D/LastPass - TagMAR Setting active UI action null
+03-07 09:20:11.336 D/LastPass - TagMAR Setting active UI action null
+03-07 09:20:13.469 D/LastPass - TagMAR Setting active UI action ForgotPasswordUIAction(actionName=startingAccountRecovery)
+03-07 09:20:13.472 D/LastPass - TagNetwork Sending segment event Account Recovery Clicked
+03-07 09:20:13.478 D/LastPass - TagMAR MAR is not set
+03-07 09:20:13.479 D/LastPass - TagMAR Setting active UI action null
+03-07 09:20:13.490 D/LastPass - TagNetwork Sending segment event Account Recovery Failed
+03-07 09:20:13.490 D/LastPass - TagNetwork Step -> OTP Status Check
+03-07 09:20:13.491 D/LastPass - TagNetwork Reason -> Local OTP not found
+03-07 09:20:20.221 D/LastPass - TagMAR Setting active UI action ForgotPasswordUIAction(actionName=startingAccountRecovery)
+03-07 09:20:20.223 D/LastPass - TagNetwork Sending segment event Account Recovery Clicked
+03-07 09:20:20.228 D/LastPass - TagMAR MAR is not set
+03-07 09:20:20.229 D/LastPass - TagMAR Setting active UI action null
+03-07 09:20:20.230 D/LastPass - TagNetwork Sending segment event Account Recovery Failed
+03-07 09:20:20.230 D/LastPass - TagNetwork Step -> OTP Status Check
+03-07 09:20:20.230 D/LastPass - TagNetwork Reason -> Local OTP not found
+03-07 09:20:21.356 D/LastPass - TagMAR Setting active UI action ForgotPasswordUIAction(actionName=sendingEmailHint)
+03-07 09:20:21.364 D/LastPass - TagNetwork Sending segment event Send Password Hint Clicked
+03-07 09:20:21.364 D/LastPass - TagNetwork --------------------------- REQUEST ----- ID: 8153748
+POST https://lastpass.com/forgot.php http/1.1
+-----------------------------------------
+
+03-07 09:20:21.368 D/LastPass - TagLogin Showing progress? true
+03-07 09:20:21.815 D/LastPass - TagNetwork --------------------------- RESPONSE (time: 450 ms) ----- ID: 8153748
+Status code: 200
+
+03-07 09:20:21.819 D/LastPass - TagLogin Showing screen 1
+03-07 09:20:21.820 D/LastPass - TagMAR Setting active UI action null
+03-07 09:20:21.822 D/LastPass - TagLogin Showing progress? false
+03-07 09:20:23.483 D/LastPass - TagCryptogra Decrypted data of LastPass
+03-07 09:20:23.883 D/LastPass - TagLogin Clearing up MFA viewmodel
+03-07 09:20:31.244 D/LastPass - TagCryptogra Decrypted data of LastPass
